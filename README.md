@@ -69,7 +69,7 @@ Measures whether players with similar passing involvement tend to connect with e
 
 ---
 
-# 📈 Passing Network Visualization
+# 📈 Passing Network Visualisation
 
 Example output from the analysis:
 
@@ -136,7 +136,7 @@ The notebook will:
 2. Filter completed passes
 3. Build the passing network
 4. Calculate tactical metrics
-5. Generate the passing network visualization
+5. Generate the passing network visualisation
 
 ---
 
@@ -164,7 +164,7 @@ Possible extensions to this project:
 * Multi-match analysis
 * Season-level passing networks
 * Player centrality metrics
-* Interactive visualizations
+* Interactive visualisations
 * Machine learning for tactical pattern detection
 
 ---
